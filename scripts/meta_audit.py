@@ -22,6 +22,10 @@ from urllib.parse import urljoin, urldefrag
 import requests
 from bs4 import BeautifulSoup
 
+# Windows consoles default to a legacy code page; force UTF-8 so symbols print.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 __version__ = "1.0.0"
 
 USER_AGENT = f"SEO-Meta-Auditor/{__version__} (+https://webtoolsrealm.com)"

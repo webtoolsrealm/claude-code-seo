@@ -1,0 +1,14 @@
+{
+  "name": "seo",
+  "displayName": "Claude Code SEO",
+  "version": "1.0.0",
+  "description": "SEO toolkit for Claude Code: meta tag audits, site health checks, technical SEO audits, redirect maps, schema markup, content briefs and AdSense readiness. By Web Tools Realm.",
+  "author": {
+    "name": "Web Tools Realm",
+    "url": "https://webtoolsrealm.com"
+  },
+  "homepage": "https://webtoolsrealm.com",
+  "repository": "https://github.com/webtoolsrealm/claude-code-seo",
+  "license": "MIT",
+  "keywords": ["seo", "technical-seo", "schema", "redirects", "ssl", "meta-tags", "adsense", "content"]
+}

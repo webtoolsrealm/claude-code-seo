@@ -19,6 +19,10 @@ from urllib.parse import urlparse
 
 import requests
 
+# Windows consoles default to a legacy code page; force UTF-8 so symbols print.
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 __version__ = "1.0.0"
 
 SITE = "https://webtoolsrealm.com"

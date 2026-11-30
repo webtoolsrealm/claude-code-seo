@@ -1,0 +1,15 @@
+{
+  "name": "webtoolsrealm",
+  "description": "Claude Code plugins by Web Tools Realm: SEO audits, site health checks and web tools. Free browser versions at https://webtoolsrealm.com",
+  "owner": {
+    "name": "Web Tools Realm",
+    "url": "https://webtoolsrealm.com"
+  },
+  "plugins": [
+    {
+      "name": "seo",
+      "source": "./",
+      "description": "SEO toolkit for Claude Code: meta audits, site health, technical audits, redirect maps, schema, content briefs and AdSense readiness."
+    }
+  ]
+}

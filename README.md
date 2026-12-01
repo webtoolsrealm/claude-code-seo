@@ -8,6 +8,8 @@
 [![Claude Code Plugin](https://img.shields.io/badge/Claude_Code-Plugin-D97757?style=for-the-badge)](#-install)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
+📖 **Full guide:** [Free SEO Plugin for Claude Code](https://webtoolsrealm.com/blog/free-seo-plugin-for-claude-code)
+
 Built by an SEO consultant with 8+ years of client work, for people who'd rather type `/seo:technical-audit example.com` than click through five tools.
 
 **No Claude Code?** Most checks are also free in your browser at **[webtoolsrealm.com](https://webtoolsrealm.com)**.
@@ -98,6 +100,7 @@ Want these checks without a terminal? **[Web Tools Realm](https://webtoolsrealm.
 
 ## 🔗 Related
 
+- [seo-toolkit](https://github.com/webtoolsrealm/seo-toolkit): the lightweight version with no scripts or hooks, made for the Claude plugin directory
 - [website-checker-cli](https://github.com/webtoolsrealm/website-checker-cli): the site checks as a standalone CLI and GitHub Action
 
 ## 🤝 Contributing
